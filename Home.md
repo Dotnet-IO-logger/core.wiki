@@ -1,6 +1,4 @@
-# Welcome to Diol
-
-## Introduction
+Welcome to Diol
 
 Diol is a Visual Studio extension that allows you to view your http logs in realtime. With Diol, you can monitor and debug your dotnet applications more easily and efficiently. Diol is free to use and the project is open source, so you can contribute to its development and improvement. Diol aims to provide you with a fun and convenient way to work with http logs in Visual Studio.
 
