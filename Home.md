@@ -10,6 +10,7 @@ Diol is a Visual Studio extension that allows you to view your http logs in real
 1. Monitoring logs in realtime
 2. Http logs
 3. Aspnet core logs
+4. EntityFramework
 
 ## Entities
 
